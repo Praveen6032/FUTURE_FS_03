@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+html, body, #__next {
+height: 100%;
+}
+
+
+body {
+font-family: theme('fontFamily.sans');
+background-color: theme('colors.neutral');
+color: #0f172a;
+}
+
+
+/* simple utility for container */
+.container {
+max-width: 1200px;
+margin-left: auto;
+margin-right: auto;
+}
